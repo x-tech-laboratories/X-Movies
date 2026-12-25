@@ -2,6 +2,8 @@
 
 <a href="https://liberapay.com/BeatLink/donate"><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg"></a> <a href="https://ko-fi.com/I4V52ANK6N"><img alt="Support me on Ko-fi" src="https://ko-fi.com/img/githubbutton_sm.svg"></a>
 
+<a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/x-tech-laboratories/X-Movies"><img alt="Get it on Obtainium" src="https://x-tech-laboratories.github.io/obtainium.png" height="48"></a>
+
 Movies and TV shows: what you plan to watch, are in the middle of, have watched or dropped, with ratings, every episode
 ticked off, and your own collections. It runs as a web page served by your own server, as a desktop app and as an Android app; the desktop and Android apps keep their own copy of
 the library, work offline, and sync with the server whenever it can be reached. It is the X-Tech port of the Trilium
