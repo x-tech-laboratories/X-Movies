@@ -42,7 +42,7 @@ export const app = define_app({
   // Each title's poster, downloaded once and kept on every device.
   synced_files: { folder: "covers", referenced: referenced_covers },
   settings: plugin_settings,
-  // Every source and catalogue is a plugin, shown and added on X-App's Plugins page by these kinds.
+  // Every source and catalogue is a plugin, shown and added under Plugins in Settings by these kinds.
   plugin_kinds,
   settings_descriptions,
   setting_key_example: "library.poster_size",

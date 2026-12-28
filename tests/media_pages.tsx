@@ -15,10 +15,10 @@ export function SettingsView() {
   return <BaseSettingsView pages={app_pages} />;
 }
 
-// Opens a plugin's dialog on the Plugins page, its host started as render_app starts it in the app.
+// Opens a plugin's dialog under Plugins in Settings, its host started as render_app starts it in the app.
 export async function open_plugin(name: string): Promise<HTMLElement> {
   await act(async () => void (await start_page_plugins()));
-  location.hash = "#/plugins";
+  location.hash = "#/settings/plugins";
   await act(async () => void window.dispatchEvent(new HashChangeEvent("hashchange")));
   fireEvent.click(await screen.findByText(name, { selector: "strong" }));
   return screen.getByRole("dialog", { name });

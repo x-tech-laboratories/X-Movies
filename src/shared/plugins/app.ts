@@ -11,7 +11,7 @@ import package_json from "../../../package.json" with { type: "json" };
 
 export const app_info: AppInfo = { id: "x-movies", version: package_json.version };
 
-// The kinds of plugins the app takes, as its Plugins page groups them.
+// The kinds of plugins the app takes, as Settings groups them.
 export const plugin_kinds = [
   { id: "title_source", label: "Movie and series sources", description: "Catalogues and services that add and import movies and series." },
 ] as const;

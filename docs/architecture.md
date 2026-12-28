@@ -58,8 +58,8 @@ A feature is two folders:
 
 `src/shared/store.ts` and `src/web/pages.tsx` list the features; nothing else knows them. Each page in
 `src/web/pages.tsx` is a section of the sidebar: Movies & Series (`#/movies`, which `#/library` still opens), with its search in the top
-bar (`use_chrome`) and its own category on the Settings page, beside the base's sections, then History and the app's
-Plugins.
+bar (`use_chrome`) and its own category on the Settings page, beside the base's sections, then History. The
+app's plugins are a section of Settings (`#/settings/plugins`).
 
 ## The library
 
@@ -81,7 +81,7 @@ Plugins.
 
 Every source and catalogue is a bundled X-App plugin, one per service, each named once by a manifest: the sources' in
 `src/shared/sources/manifests.ts`, the catalogue's in `src/shared/library/manifests.ts` (TMDB). A manifest lists the service's own settings, its keys
-marked `secret`, and its kind (`title_source`), by which X-App's Plugins page groups them.
+marked `secret`, and its kind (`title_source`), by which the Plugins section of Settings groups them.
 
 - The store's side (`src/shared/plugins/host.ts`) is a plugin host that `open_plugin_host` makes afresh for each use, so
   a plugin switched on, or given a key, on any device holds at once. Plugins provide an `importer` or a `title_catalog`.
@@ -96,7 +96,7 @@ marked `secret`, and its kind (`title_source`), by which X-App's Plugins page gr
   (`know_plugin_services` in `src/shared/store.ts`). The page imports their `web` side with `load_plugin_modules`: from
   the server's `/api/plugins/` behind sign-in, or on the desktop through `page().read_plugin_file` and `bridge_fetch_text`
   from the daemon the window works on. A phone loads none.
-- The page's side (`src/web/plugins.tsx`) gives each plugin a row on X-App's Plugins page, whose dialog shows its on or
+- The page's side (`src/web/plugins.tsx`) gives each plugin a row in the Plugins section of Settings, whose dialog shows its on or
   off, its settings and what it puts in the `panel` slot, such as Trakt's or Stremio's sign-in; Stremio also fills
   `title_actions` on each title's page.
 

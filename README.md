@@ -97,8 +97,8 @@ run syncs, so they do not both run it, and a failing source still counts as a ru
 ## Plugins
 
 Every source and catalogue is a plugin bundled with the app, one per service, on the X-App plugin host: TMDB, Trakt
-and Stremio. Each has a side in the store, which provides its catalogue or importer, and a side in the page, a row on
-the Plugins page whose dialog holds its switch, its settings and its panel. Keys are secret settings, never shown to other programs. On or off and their
+and Stremio. Each has a side in the store, which provides its catalogue or importer, and a side in the page, a row
+under **Settings → Plugins** whose dialog holds its switch, its settings and its panel. Keys are secret settings, never shown to other programs. On or off and their
 settings are synced like any other setting, so a plugin turned off on one device is off everywhere, and its calls
 refuse while it is off.
 
