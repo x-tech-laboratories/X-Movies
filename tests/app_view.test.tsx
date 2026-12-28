@@ -45,14 +45,14 @@ afterEach(() => {
 });
 
 describe("sidebar", () => {
-  it("opens on the Library, lists Movies & Series, History and Plugins, and marks the one shown", async () => {
+  it("opens on the Library, lists Movies & Series and History, and marks the one shown", async () => {
     fake_page();
     render(<App />);
 
     expect(await screen.findByRole("heading", { level: 1, name: "Library" })).toBeTruthy();
     const sidebar = screen.getByRole("navigation", { name: "Main" });
     const links = [...sidebar.querySelectorAll(".sidebar-links a")];
-    expect(links.map((link) => link.textContent)).toEqual(["Movies & Series", "History", "Plugins"]);
+    expect(links.map((link) => link.textContent)).toEqual(["Movies & Series", "History"]);
     expect(links[0]!.getAttribute("aria-current")).toBe("page");
     expect(screen.getByLabelText("Search your library and the catalogues, or paste a link")).toBeTruthy();
 
@@ -134,7 +134,7 @@ describe("title page", () => {
   });
 });
 
-describe("importing on the Plugins page", () => {
+describe("importing under Plugins in Settings", () => {
   it("opens each source's own dialog, with its panel only while it is on", async () => {
     const store = fake_page();
     render(<App />);

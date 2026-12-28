@@ -1,6 +1,6 @@
-// The page's side of the plugins: each one's panel, which X-App's Plugins page draws in its dialog, and the parts
+// The page's side of the plugins: each one's panel, which Settings draws in its dialog, and the parts
 // sources add elsewhere, such as Stremio's links on each title's page. On or off and each plugin's settings are the
-// same synced records the store's side reads, so a plugin turned off on the Plugins page stops everywhere.
+// same synced records the store's side reads, so a plugin turned off in Settings stops everywhere.
 
 // ── Imports ──────────────────────────────────────────────────────────────────
 
@@ -67,7 +67,7 @@ function page_plugins(): { host: PluginHost<PagePluginApi>; added: Promise<void>
   return current;
 }
 
-// The host the Plugins page shows, its plugins' controls drawn from their panel slot.
+// The host whose plugins Settings lists, its plugins' controls drawn from their panel slot.
 export function page_plugin_host(): PluginHost<PagePluginApi> {
   return page_plugins().host;
 }

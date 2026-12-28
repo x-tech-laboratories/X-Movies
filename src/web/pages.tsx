@@ -31,7 +31,7 @@ export const app_pages = {
   app,
   pages,
   use_chrome,
-  // Every source and catalogue on X-App's Plugins page, each one's sign-in or import in its dialog.
+  // Every source and catalogue in the Plugins section of Settings, each one's sign-in or import in its dialog.
   get plugins() {
     return { host: page_plugin_host(), panel: { slot: "panel" } };
   },
